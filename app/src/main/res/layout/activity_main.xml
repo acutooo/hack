@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:layout_marginEnd="10dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginStart="10dp"
+    android:background="@android:color/white">
+
+    <!-- Safe Mode Banner -->
+    <LinearLayout
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:visibility="gone"
+        android:layout_marginTop="20dp"
+        android:id="@+id/awdawd">
+
+        <LinearLayout
+            android:layout_height="30dp"
+            android:layout_width="wrap_content"
+            android:paddingEnd="10dp"
+            android:background="@drawable/cornertop"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:visibility="visible"
+                android:gravity="center"
+                android:fontFamily="@font/mfontx"
+                android:textSize="13sp"
+                android:textColor="@color/white"
+                android:layout_marginStart="5dp"
+                android:id="@+id/texttag"
+                android:text="@string/SafeMode" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Main ScrollView - Tüm içeriği kaydırılabilir yap -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/awdawd"
+        android:fillViewport="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:visibility="visible"
+            android:gravity="center|top"
+            android:orientation="vertical"
+            android:paddingBottom="30dp"
+            android:layout_marginTop="5dp"
+            android:id="@+id/hackkkk">
+
+            <LinearLayout
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp">
+
+
+
+                <LinearLayout
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginEnd="24dp"
+                    android:padding="12dp"
+                    android:background="@drawable/info_card_background"
+                    android:elevation="1dp">
+
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:layout_height="wrap_content"
+                            android:layout_width="wrap_content"
+                            android:textSize="16sp"
+                            android:textColor="@color/black"
+                            android:text="4.3.0"
+                            android:textStyle="bold"
+                            android:fontFamily="sans-serif-medium" />
+
+                        <TextView
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:textSize="16sp"
+                            android:textColor="@android:color/darker_gray"
+                            android:text="Installed"
+                            android:gravity="end"
+                            android:fontFamily="sans-serif-medium" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:id="@+id/bmode"
+                            android:layout_height="wrap_content"
+                            android:layout_width="wrap_content"
+                            android:textSize="16sp"
+                            android:textColor="@color/black"
+                            android:text="Manual"
+                            android:textStyle="bold"
+                            android:fontFamily="sans-serif-medium" />
+
+                        <TextView
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:textSize="16sp"
+                            android:textColor="@android:color/darker_gray"
+                            android:text="Bypass Mode"
+                            android:gravity="end"
+                            android:fontFamily="sans-serif-medium" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:id="@+id/safe_txt"
+                            android:layout_height="wrap_content"
+                            android:layout_width="wrap_content"
+                            android:textSize="16sp"
+                            android:textColor="@color/green"
+                            android:text="Safe"
+                            android:textStyle="bold"
+                            android:fontFamily="sans-serif-medium" />
+
+                        <TextView
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:textSize="16sp"
+                            android:textColor="@android:color/darker_gray"
+                            android:text="Status"
+                            android:gravity="end"
+                            android:fontFamily="sans-serif-medium" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:id="@+id/deviceInfoTextView"
+                            android:layout_height="wrap_content"
+                            android:layout_width="wrap_content"
+                            android:textSize="14sp"
+                            android:textColor="@color/black"
+                            android:text="null"
+                            android:textStyle="bold"
+                            android:fontFamily="sans-serif-medium" />
+
+                        <TextView
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:textSize="16sp"
+                            android:textColor="@android:color/darker_gray"
+                            android:text="Device"
+                            android:gravity="end"
+                            android:fontFamily="sans-serif-medium" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="4dp"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp"
+                        android:background="@drawable/timer_background">
+
+                        <LinearLayout
+                            android:layout_height="wrap_content"
+                            android:layout_width="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+                            <TextView android:id="@+id/tv_d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00" android:textSize="18sp" android:textColor="#FF212A3B" android:textStyle="bold" android:fontFamily="monospace"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="d " android:textSize="12sp" android:textColor="#000" android:layout_marginStart="2dp"/>
+                            <TextView android:id="@+id/tv_h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00" android:textSize="18sp" android:textColor="#FF212A3B" android:textStyle="bold" android:fontFamily="monospace"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="h " android:textSize="12sp" android:textColor="#000" android:layout_marginStart="2dp"/>
+                            <TextView android:id="@+id/tv_m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00" android:textSize="18sp" android:textColor="#FF212A3B" android:textStyle="bold" android:fontFamily="monospace"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="m " android:textSize="12sp" android:textColor="#000" android:layout_marginStart="2dp"/>
+                            <TextView android:id="@+id/tv_s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00" android:textSize="18sp" android:textColor="#FF212A3B" android:textStyle="bold" android:fontFamily="monospace"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="s" android:textSize="12sp" android:textColor="#000" android:layout_marginStart="2dp"/>
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:textSize="16sp"
+                            android:textColor="@android:color/darker_gray"
+                            android:text="Subscription"
+                            android:gravity="end"
+                            android:fontFamily="sans-serif-medium" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Action Buttons -->
+                <LinearLayout
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:layout_height="48dp"
+                            android:layout_width="match_parent"
+                            app:icon="@drawable/play"
+                            android:fontFamily="@font/pubg"
+                            android:textSize="16sp"
+                            app:iconTint="@color/green"
+                            android:textColor="@color/green"
+                            style="@style/Theme.CheatUIDev.MainActivity.ActionButton"
+                            android:id="@+id/play"
+                            android:text="PLAY"
+                            android:letterSpacing="0.05" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:layout_height="48dp"
+                            android:layout_width="match_parent"
+                            app:icon="@drawable/ic_turn"
+                            android:fontFamily="@font/pubg"
+                            android:textSize="16sp"
+                            app:iconTint="#FF5722"
+                            android:textColor="#FF5722"
+                            style="@style/Theme.CheatUIDev.MainActivity.ActionButton"
+                            android:id="@+id/hiderecord"
+                            android:text="HIDE REC"
+                            android:letterSpacing="0.05" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Extra Features Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:layout_height="48dp"
+                    android:layout_width="match_parent"
+                    app:icon="@drawable/fan"
+                    android:fontFamily="@font/pubg"
+                    android:textSize="16sp"
+                    app:iconTint="#03A9F4"
+                    android:textColor="#03A9F4"
+                    style="@style/Theme.CheatUIDev.MainActivity.ActionButton"
+                    android:gravity="center"
+                    android:id="@+id/ExtraApps"
+                    android:text="EXTRA FEATURES"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:letterSpacing="0.05" />
+
+                <!-- Games Section Title -->
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:visibility="visible"
+                    android:textAppearance="?textAppearanceSubtitle1"
+                    android:ellipsize="end"
+                    android:paddingVertical="12dp"
+                    android:textSize="18sp"
+                    android:textColor="@color/black"
+                    android:text="Supported Games"
+                    android:textStyle="bold"
+                    android:paddingStart="16dp"
+                    android:fontFamily="sans-serif-medium" />
+
+                <!-- Games List -->
+                <LinearLayout
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:paddingBottom="16dp">
+
+                    <!-- PUBGM India -->
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingBottom="12dp"
+                        android:paddingTop="12dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:background="?selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_height="48dp"
+                            android:layout_width="48dp"
+                            android:src="@drawable/circlebgmi"
+                            app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                            android:layout_gravity="center"
+                            android:contentDescription="PUBGM India" />
+
+                        <Space
+                            android:layout_height="0dp"
+                            android:layout_width="12dp"
+                            android:layout_gravity="center_vertical" />
+
+                        <LinearLayout
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:orientation="vertical"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="fill_parent"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                                android:fontFamily="@font/pubg"
+                                android:textColor="@color/black"
+                                android:singleLine="true"
+                                android:maxLines="1"
+                                android:text="PUBG INDIA"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="wrap_content"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                                android:id="@+id/vrindia"
+                                android:text="com.pubg.imobile"
+                                android:textSize="11sp"
+                                android:textColor="@android:color/darker_gray" />
+
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:layout_height="32dp"
+                            android:layout_width="80dp"
+                            android:textSize="11sp"
+                            android:fontFamily="@font/pubg"
+                            android:textColor="#FF212A3B"
+                            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                            android:id="@+id/InstallBgmi"
+                            android:text="PLAY" />
+
+                    </LinearLayout>
+
+                    <!-- PUBGM Global -->
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingBottom="12dp"
+                        android:paddingTop="12dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:background="?selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_height="48dp"
+                            android:layout_width="48dp"
+                            android:src="@drawable/circlegl"
+                            app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                            android:layout_gravity="center"
+                            android:id="@+id/icon2"
+                            android:contentDescription="PUBGM Global" />
+
+                        <Space
+                            android:layout_height="0dp"
+                            android:layout_width="12dp"
+                            android:layout_gravity="center_vertical" />
+
+                        <LinearLayout
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:orientation="vertical"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="fill_parent"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                                android:fontFamily="@font/pubg"
+                                android:textColor="@color/black"
+                                android:singleLine="true"
+                                android:maxLines="1"
+                                android:id="@+id/title2"
+                                android:text="PUBG GLOBAL"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="wrap_content"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                                android:id="@+id/vrGlobal"
+                                android:text="com.tencent.ig"
+                                android:textSize="11sp"
+                                android:textColor="@android:color/darker_gray" />
+
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:layout_height="32dp"
+                            android:layout_width="80dp"
+                            android:textSize="11sp"
+                            android:fontFamily="@font/pubg"
+                            android:textColor="#FF212A3B"
+                            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                            android:id="@+id/InstallGlobal"
+                            android:text="PLAY" />
+
+                    </LinearLayout>
+
+                    <!-- PUBGM Korea -->
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingBottom="12dp"
+                        android:paddingTop="12dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:background="?selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_height="48dp"
+                            android:layout_width="48dp"
+                            android:src="@drawable/krcircle"
+                            app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                            android:layout_gravity="center"
+                            android:id="@+id/icon3"
+                            android:contentDescription="PUBGM Korea" />
+
+                        <Space
+                            android:layout_height="0dp"
+                            android:layout_width="12dp"
+                            android:layout_gravity="center_vertical" />
+
+                        <LinearLayout
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:orientation="vertical"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="fill_parent"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                                android:fontFamily="@font/pubg"
+                                android:textColor="@color/black"
+                                android:singleLine="true"
+                                android:maxLines="1"
+                                android:id="@+id/title3"
+                                android:text="PUBG KOREA"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="wrap_content"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                                android:id="@+id/vrKorea"
+                                android:text="com.pubg.krmobile"
+                                android:textSize="11sp"
+                                android:textColor="@android:color/darker_gray" />
+
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:layout_height="32dp"
+                            android:layout_width="80dp"
+                            android:textSize="11sp"
+                            android:fontFamily="@font/pubg"
+                            android:textColor="#FF212A3B"
+                            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                            android:id="@+id/InstallKR"
+                            android:text="PLAY" />
+
+                    </LinearLayout>
+
+                    <!-- PUBGM Vietnam -->
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingBottom="12dp"
+                        android:paddingTop="12dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:background="?selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_height="48dp"
+                            android:layout_width="48dp"
+                            android:src="@drawable/circlevn"
+                            app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                            android:layout_gravity="center"
+                            android:id="@+id/icon4"
+                            android:contentDescription="PUBGM Vietnam" />
+
+                        <Space
+                            android:layout_height="0dp"
+                            android:layout_width="12dp"
+                            android:layout_gravity="center_vertical" />
+
+                        <LinearLayout
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:orientation="vertical"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="fill_parent"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                                android:fontFamily="@font/pubg"
+                                android:textColor="@color/black"
+                                android:singleLine="true"
+                                android:maxLines="1"
+                                android:id="@+id/title4"
+                                android:text="PUBG VİETNAM"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="wrap_content"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                                android:id="@+id/vrVNG"
+                                android:text="com.vng.pubgmobile"
+                                android:textSize="11sp"
+                                android:textColor="@android:color/darker_gray" />
+
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:layout_height="32dp"
+                            android:layout_width="80dp"
+                            android:textSize="11sp"
+                            android:fontFamily="@font/pubg"
+                            android:textColor="#FF212A3B"
+                            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                            android:id="@+id/InstallVNG"
+                            android:text="PLAY" />
+
+                    </LinearLayout>
+
+                    <!-- PUBGM Taiwan -->
+                    <LinearLayout
+                        android:layout_height="wrap_content"
+                        android:layout_width="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingBottom="12dp"
+                        android:paddingTop="12dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:background="?selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_height="48dp"
+                            android:layout_width="48dp"
+                            android:src="@drawable/circletw"
+                            app:shapeAppearance="@style/Theme.CheatUIDev.ShapeAppearanceOverlay.Circle"
+                            android:layout_gravity="center"
+                            android:id="@+id/icon5"
+                            android:contentDescription="PUBGM Taiwan" />
+
+                        <Space
+                            android:layout_height="0dp"
+                            android:layout_width="12dp"
+                            android:layout_gravity="center_vertical" />
+
+                        <LinearLayout
+                            android:layout_height="wrap_content"
+                            android:layout_width="0dp"
+                            android:orientation="vertical"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="fill_parent"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                                android:fontFamily="@font/pubg"
+                                android:textColor="@color/black"
+                                android:singleLine="true"
+                                android:maxLines="1"
+                                android:id="@+id/title5"
+                                android:text="PUBG TAİWAN"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_height="wrap_content"
+                                android:layout_width="wrap_content"
+                                android:textAppearance="@style/TextAppearance.MaterialComponents.Caption"
+                                android:id="@+id/vrTW"
+                                android:text="com.rekoo.pubgm"
+                                android:textSize="11sp"
+                                android:textColor="@android:color/darker_gray" />
+
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:layout_height="32dp"
+                            android:layout_width="80dp"
+                            android:textSize="11sp"
+                            android:fontFamily="@font/pubg"
+                            android:textColor="#FF212A3B"
+                            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                            android:id="@+id/InstallTW"
+                            android:text="PLAY" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>
